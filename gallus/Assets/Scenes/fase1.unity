@@ -1637,7 +1637,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1684982495
   m_SortingLayer: 6
-  m_SortingOrder: 65
+  m_SortingOrder: 11
   m_Sprite: {fileID: -1829454575, guid: 75c627ff334c1c14c8684900976f64d9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -1714,7 +1714,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 199, y: 148}
+  m_AnchoredPosition: {x: 43, y: 102}
   m_SizeDelta: {x: 98.74, y: 80.3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &353830367
@@ -1780,7 +1780,7 @@ MonoBehaviour:
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
+  m_TextWrappingMode: 0
   m_wordWrappingRatios: 0.4
   m_overflowMode: 0
   m_linkedTextComponent: {fileID: 0}
@@ -2544,8 +2544,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d4091445ee718614985496f48fac61d1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BotaoCompra
-  preco: 5
-  preco2: 5
+  preco: 80
+  preco2: 115
   idSkin: 1
   idSkin2: 3
   textoDinhero: {fileID: 1050613149}
@@ -3382,7 +3382,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1050613148
 RectTransform:
   m_ObjectHideFlags: 0
@@ -3392,14 +3392,14 @@ RectTransform:
   m_GameObject: {fileID: 1050613147}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: -0.00033009422}
-  m_LocalScale: {x: 1.2475, y: 1.2474996, z: 1.2475}
+  m_LocalScale: {x: 1.0242146, y: 1.0242143, z: 1.0242146}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1515766712}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 135.53758, y: 147.09732}
+  m_AnchoredPosition: {x: -77.8, y: 107}
   m_SizeDelta: {x: 98.74, y: 80.3}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1050613149
@@ -3422,7 +3422,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Voc\xEA n\xE3o tem dinheiro\no suficiente para isso."
+  m_text: "Voc\xEA n\xE3o tem dinheiroo suficiente para isso.\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 72bbd7e65cfe5e1449d2b64e4878804c, type: 2}
   m_sharedMaterial: {fileID: 7391321193220108050, guid: 72bbd7e65cfe5e1449d2b64e4878804c, type: 2}
@@ -3465,7 +3465,7 @@ MonoBehaviour:
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
+  m_TextWrappingMode: 0
   m_wordWrappingRatios: 0.4
   m_overflowMode: 0
   m_linkedTextComponent: {fileID: 0}
@@ -3487,7 +3487,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -232.06404, y: 0, z: -1.0887661, w: 0}
+  m_margin: {x: -232.06404, y: 0, z: -96.431885, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -3532,6 +3532,96 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1085366122
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1085366123}
+  - component: {fileID: 1085366124}
+  m_Layer: 0
+  m_Name: 13_0
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1085366123
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1085366122}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 272, y: -170, z: -4498.724}
+  m_LocalScale: {x: 56.20348, y: 52.14057, z: 54.095848}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1515766712}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &1085366124
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1085366122}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 485044755
+  m_SortingLayer: 7
+  m_SortingOrder: 5
+  m_Sprite: {fileID: 8389134475083476877, guid: 2defc109281043c4187e8433afbab812, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1.14, y: 1.47}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
 --- !u!1 &1139602712
 GameObject:
   m_ObjectHideFlags: 0
@@ -4245,7 +4335,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GerenciadorVitoria
   painelVitoria: {fileID: 1149256358}
-  totalInimigosNaFase: 25
+  totalInimigosNaFase: 35
   gInim: {fileID: 1370077361}
   proximaFase: fase2
   fadeImage: {fileID: 1401904356}
@@ -5161,12 +5251,9 @@ RectTransform:
   - {fileID: 276940807}
   - {fileID: 302517392}
   - {fileID: 432079567}
-  - {fileID: 1050613148}
-  - {fileID: 353830366}
   - {fileID: 1593085396}
   - {fileID: 1758718120}
   - {fileID: 1900950460}
-  - {fileID: 346089637}
   - {fileID: 1240264056}
   - {fileID: 1645179237}
   - {fileID: 157129434}
@@ -5174,6 +5261,10 @@ RectTransform:
   - {fileID: 514495077}
   - {fileID: 2105366687}
   - {fileID: 728311591}
+  - {fileID: 1085366123}
+  - {fileID: 1050613148}
+  - {fileID: 353830366}
+  - {fileID: 346089637}
   m_Father: {fileID: 1383859114}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -6924,6 +7015,7 @@ GameObject:
   - component: {fileID: 2050663106}
   - component: {fileID: 2050663107}
   - component: {fileID: 2050663108}
+  - component: {fileID: 2050663109}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -6964,7 +7056,7 @@ MonoBehaviour:
   ovoPrefab: {fileID: 1294717467854912593, guid: 8cc143dc95515ab4e9234bca100e5c85, type: 3}
   intervaloTiro: 0.4
   anguloSegundoOvo: 20
-  ovosRestantes: 35
+  ovosRestantes: 45
   textoHUD: {fileID: 810829896}
   ovosportiro: 1
   jamorri: 0
@@ -7051,7 +7143,7 @@ Animator:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2050663101}
-  m_Enabled: 1
+  m_Enabled: 0
   m_Avatar: {fileID: 0}
   m_Controller: {fileID: 9100000, guid: ea0c8e28c2b823449aeb2e4ecd8f868d, type: 2}
   m_CullingMode: 0
@@ -7082,6 +7174,21 @@ MonoBehaviour:
   sprite3: {fileID: -3674121347307573771, guid: 67c9f14541957d648b5db103a219d0a1, type: 3}
   spritefestivo: {fileID: 5629600339287228216, guid: 98dcf982f34dc0f4ca81f59abe880067, type: 3}
   galinhaController: {fileID: 0}
+  ovoNormal: {fileID: 0}
+  ovoSkin: {fileID: 0}
+  ovo3: {fileID: 0}
+  ovoFestivo: {fileID: 1294717467854912593, guid: db37b7e128b4081438639eba3bb5baba, type: 3}
+  quadrosNormal:
+  - {fileID: 8545454410638429398, guid: 67c9f14541957d648b5db103a219d0a1, type: 3}
+  - {fileID: -6613393898527795157, guid: 67c9f14541957d648b5db103a219d0a1, type: 3}
+  quadrosSkin:
+  - {fileID: 2912297781628502651, guid: 67c9f14541957d648b5db103a219d0a1, type: 3}
+  - {fileID: 5285808030655182707, guid: 67c9f14541957d648b5db103a219d0a1, type: 3}
+  quadros3: []
+  quadrosFestivo:
+  - {fileID: 5629600339287228216, guid: 98dcf982f34dc0f4ca81f59abe880067, type: 3}
+  - {fileID: 558710071041825065, guid: 2b49e5cbc1037674385645cb3865f57c, type: 3}
+  tempoPorQuadro: 0.25
   skinEquipada: 0
 --- !u!61 &2050663108
 BoxCollider2D:
@@ -7129,6 +7236,20 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 2.41, y: 2.45}
   m_EdgeRadius: 0
+--- !u!114 &2050663109
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2050663101}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f2c03433049e7c41b06455aa2d10994, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PulsoGalinha
+  velocidade: 6
+  forca: 0.2
 --- !u!1 &2070771744
 GameObject:
   m_ObjectHideFlags: 0
@@ -7466,8 +7587,8 @@ SceneRoots:
   - {fileID: 1805283956}
   - {fileID: 1900808607}
   - {fileID: 804757437}
-  - {fileID: 401868550}
   - {fileID: 1370077360}
   - {fileID: 1233568248}
   - {fileID: 1181613687}
   - {fileID: 742409503}
+  - {fileID: 401868550}

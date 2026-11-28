@@ -9,17 +9,21 @@ public class FadeVictory : MonoBehaviour
     public float velocidadeFade = 0.8f;
     public string vitoria = "vitoria";
 
+  
     public void IrParaVitoria()
     {
+    
         StartCoroutine(FazerFade());
     }
     IEnumerator FazerFade()
     {
+        
         Debug.Log("Iniciou o Fade...");
         Color cor = fadeImage.color;
 
         while (cor.a < 1f)
         {
+           
             cor.a += velocidadeFade * Time.unscaledDeltaTime;
 
             if (cor.a > 1f)

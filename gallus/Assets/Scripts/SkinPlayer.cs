@@ -1,5 +1,4 @@
-﻿using System.Collections;
-using UnityEngine;
+﻿using UnityEngine;
 
 public class SkinPlayer : MonoBehaviour
 {
@@ -10,15 +9,31 @@ public class SkinPlayer : MonoBehaviour
     public Sprite spritefestivo;
     public GalinhaController galinhaController;
 
-    public int skinEquipada = 0; 
+    [Header("Ovo de cada skin (opcional)")]
+    public GameObject ovoNormal;
+    public GameObject ovoSkin;
+    public GameObject ovo3;
+    public GameObject ovoFestivo;
+
+    [Header("Animação de voar (opcional)")]
+    public Sprite[] quadrosNormal;
+    public Sprite[] quadrosSkin;
+    public Sprite[] quadros3;
+    public Sprite[] quadrosFestivo;
+    public float tempoPorQuadro = 0.15f;
+
+    public int skinEquipada = 0;
 
     private SpriteRenderer sr;
+    private Sprite[] quadrosAtuais;
+    private int quadroAtual;
+    private float cronometro;
 
     void Start()
     {
         sr = GetComponent<SpriteRenderer>();
+        if (galinhaController == null) galinhaController = GetComponent<GalinhaController>();
         AplicarSkinAtual();
-        galinhaController = GetComponent<GalinhaController>();
     }
 
     public void EquiparSkin(int idSkin)
@@ -29,17 +44,58 @@ public class SkinPlayer : MonoBehaviour
 
     public void AplicarSkinAtual()
     {
+        Sprite parado = spriteNormal;
+        GameObject ovo = ovoNormal;
+        quadrosAtuais = quadrosNormal;
+        int tiro = 0;
+
         switch (skinEquipada)
         {
-            case 2: if (sprite3 != null) sr.sprite = sprite3;break;
-            case 1: if (spriteSkin != null) sr.sprite = spriteSkin;
-                galinhaController.DefinirTipoDeTiro(2);
+            case 1:
+                parado = spriteSkin;
+                ovo = ovoSkin;
+                quadrosAtuais = quadrosSkin;
+                tiro = 2;
                 break;
-            default: if (spriteNormal != null) sr.sprite = spriteNormal; break;
-                case 3: if (spritefestivo != null) sr.sprite = spritefestivo;
-                galinhaController.DefinirTipoDeTiro(3);
+            case 2:
+                parado = sprite3;
+                ovo = ovo3;
+                quadrosAtuais = quadros3;
+                break;
+            case 3:
+                parado = spritefestivo;
+                ovo = ovoFestivo;
+                quadrosAtuais = quadrosFestivo;
+                tiro = 2;
                 break;
         }
-        Debug.Log("Skin equipada: " + skinEquipada);
+
+        quadroAtual = 0;
+        cronometro = 0f;
+
+        if (sr != null)
+        {
+            if (quadrosAtuais != null && quadrosAtuais.Length > 0) sr.sprite = quadrosAtuais[0];
+            else if (parado != null) sr.sprite = parado;
+        }
+
+        if (galinhaController != null)
+        {
+            if (tiro > 0) galinhaController.DefinirTipoDeTiro(tiro);
+            if (ovo != null) galinhaController.ovoPrefab = ovo;
+        }
+    }
+
+    void Update()
+    {
+        if (quadrosAtuais == null || quadrosAtuais.Length < 2) return;
+
+        cronometro += Time.deltaTime;
+        if (cronometro >= tempoPorQuadro)
+        {
+            cronometro = 0f;
+            quadroAtual = (quadroAtual + 1) % quadrosAtuais.Length;
+            sr.sprite = quadrosAtuais[quadroAtual];
+        }
     }
 }

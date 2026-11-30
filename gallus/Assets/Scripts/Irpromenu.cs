@@ -7,9 +7,9 @@ public class Irpromenu : MonoBehaviour
 
     void Update()
     {
-        if(Input.GetKeyDown(KeyCode.Escape))
-        { 
-
+        if (Input.GetKeyDown(KeyCode.Escape))
+        {
+            Time.timeScale = 1f;
             SceneManager.LoadScene("menu");
         }
     }

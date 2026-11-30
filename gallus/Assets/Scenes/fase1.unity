@@ -1747,7 +1747,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4278190335
-  m_fontColor: {r: 1, g: 0, b: 0, a: 1}
+  m_fontColor: {r: 0.54013693, g: 1, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -2219,8 +2219,8 @@ Transform:
   m_GameObject: {fileID: 514495076}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -322.7577, y: 30, z: -4496.958}
-  m_LocalScale: {x: 8.6, y: 7.215, z: 58}
+  m_LocalPosition: {x: -322.38, y: 29.35, z: -4496.958}
+  m_LocalScale: {x: 72.09222, y: 58.277824, z: 58}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1515766712}
@@ -3422,7 +3422,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Voc\xEA n\xE3o tem dinheiroo suficiente para isso.\n"
+  m_text: "Voc\xEA n\xE3o tem dinheiro o suficiente para isso.\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 72bbd7e65cfe5e1449d2b64e4878804c, type: 2}
   m_sharedMaterial: {fileID: 7391321193220108050, guid: 72bbd7e65cfe5e1449d2b64e4878804c, type: 2}
